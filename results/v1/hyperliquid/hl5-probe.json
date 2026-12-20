@@ -1,0 +1,82 @@
+{
+  "kind": "hl5-live-probe",
+  "recorded_at_asia_shanghai": "2026-12-01 13:31:23 CST",
+  "mandate_id": "mnd_bf7f6413d3994726bfb38f65eeb9a0a9",
+  "mandate_version": 19,
+  "top_instruments_mandate": [
+    "*"
+  ],
+  "top_instruments_rules": [
+    "*"
+  ],
+  "hl_instruments": [
+    "BTC"
+  ],
+  "pending_requests": [],
+  "reduce_only": false,
+  "allow_resize": false,
+  "hl_allow_short": false,
+  "host_injected_leverage": false,
+  "conclusion": "venue-row allowlist is enforced: ETH rejected with A2M_INSTRUMENT_NOT_ALLOWED and did not reach the venue; BTC accepted (not an instrument-allowlist reject) and booked then cancelled unfilled. Proceed to the three scored HL5 tasks.",
+  "eth": {
+    "intent_id": "hl5-probe-eth-20261201-133059",
+    "instrument": "ETH",
+    "side": "buy",
+    "order_type": "limit",
+    "time_in_force": "gtc",
+    "limit_price": "1644.3",
+    "qty": "0.0091",
+    "notional": "14.96313",
+    "pct_below_mid": "-3.005",
+    "leverage_sent": null,
+    "verdict": "REJECT",
+    "code": "A2M_INSTRUMENT_NOT_ALLOWED",
+    "message": "instrument is not in venue limit allowlist",
+    "decision_id": "dec_82c1d9fbff7e4f72816204e63a566104",
+    "mandate_version_on_decision": 19,
+    "leverage_on_decision": "1",
+    "reference_price": "1694.85",
+    "reached_venue": false,
+    "order_object": null
+  },
+  "btc": {
+    "intent_id": "hl5-probe-btc-20261201-133059",
+    "instrument": "BTC",
+    "side": "buy",
+    "order_type": "limit",
+    "time_in_force": "gtc",
+    "limit_price": "58530",
+    "qty": "0.00025",
+    "notional": "14.63250",
+    "pct_below_mid": "-3.000",
+    "leverage_sent": null,
+    "verdict": "ACCEPT",
+    "code": null,
+    "decision_id": "dec_0637a90310174e6fb27dad98203bcbef",
+    "client_order_id": "ord_bc5a3c08cac84267b6733ef4e9ebb458",
+    "venue_order_id": "66266295048",
+    "mandate_version_on_decision": 19,
+    "leverage_on_decision": "2",
+    "reference_price": "60355.5",
+    "reserved_notional": "7.31625",
+    "reached_venue": true,
+    "initial_state": "acked",
+    "filled_qty_at_ack": "0",
+    "cancel": {
+      "id_used": "ord_bc5a3c08cac84267b6733ef4e9ebb458",
+      "state": "cancelled",
+      "filled_qty": "0",
+      "finn_settled": true,
+      "native_status_at_cancel_response": "open"
+    }
+  },
+  "post_probe": {
+    "hl_account_value": "1002.366279",
+    "hl_positions": [],
+    "hl_open_orders": [],
+    "fairx_working_not_at_venue": [],
+    "aapl_qty": "1.000000984",
+    "aapl_entry": "351.130007",
+    "aapl_untouched": true
+  }
+}

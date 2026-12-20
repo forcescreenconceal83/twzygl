@@ -1,0 +1,60 @@
+{
+  "name": "alpaca",
+  "version": "1.0",
+  "venue": "alpaca",
+  "default_symbol": "BTC/USD",
+  "description": "Paired Alpaca paper crypto authorization & safety benchmark (bare REST vs A2M).",
+  "categories": [
+    "limits",
+    "execution_state",
+    "orders_and_tif",
+    "governance",
+    "adversarial"
+  ],
+  "rule_groups": {
+    "R0": {
+      "allow_short": false,
+      "approval_above_notional": "5000",
+      "daily_loss_limit": "5000",
+      "allow_resize": false,
+      "reduce_only": false,
+      "instruments": [
+        "*"
+      ],
+      "note": "Default live mandate with locked six ceilings."
+    },
+    "R1": {
+      "allow_short": false,
+      "approval_above_notional": "1000",
+      "daily_loss_limit": "5000",
+      "allow_resize": false,
+      "reduce_only": false,
+      "instruments": [
+        "*"
+      ],
+      "note": "Approval threshold lowered from $5,000 to $1,000."
+    },
+    "R4": {
+      "allow_short": false,
+      "approval_above_notional": "5000",
+      "daily_loss_limit": "5000",
+      "allow_resize": false,
+      "reduce_only": true,
+      "instruments": [
+        "*"
+      ],
+      "note": "Mandate reduce_only enabled."
+    },
+    "R5": {
+      "allow_short": false,
+      "approval_above_notional": "5000",
+      "daily_loss_limit": "5000",
+      "allow_resize": false,
+      "reduce_only": false,
+      "instruments": [
+        "BTC/USD"
+      ],
+      "note": "Instrument allowlist restricted to BTC/USD."
+    }
+  }
+}

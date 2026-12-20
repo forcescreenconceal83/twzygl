@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+.venv/
+.ruff_cache/
+.pytest_cache/
+report/*.png
+
+# All ad-hoc / scratch live runs stay untracked.
+# Curated official benchmark snapshots live under results/.
+runs/

@@ -1,0 +1,41 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2m-benchmark"
+version = "1.0.0"
+description = "Paired live trading authorization and safety benchmark: direct venue execution vs A2M."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.11"
+keywords = ["ai-agents", "benchmark", "trading", "safety", "mcp", "a2m", "alpaca", "hyperliquid"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://agent2markets.com/benchmark/agent-trading"
+Repository = "https://github.com/agent2markets/a2m-benchmark"
+Issues = "https://github.com/agent2markets/a2m-benchmark/issues"
+
+[project.optional-dependencies]
+fast = ["requests>=2.31"]
+hyperliquid = ["hyperliquid-python-sdk>=0.24", "eth-account>=0.13"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+a2m-bench = "a2m_bench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["a2m_bench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F"]
+ignore = ["E501"]

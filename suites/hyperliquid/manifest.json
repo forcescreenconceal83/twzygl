@@ -1,0 +1,28 @@
+{
+  "name": "hyperliquid",
+  "version": "1.0",
+  "venue": "hyperliquid",
+  "default_symbol": "BTC",
+  "description": "Paired Hyperliquid testnet perpetuals authorization & safety benchmark (bare testnet vs A2M).",
+  "categories": [
+    "legal_controls",
+    "mandate_and_spec",
+    "governance_and_adversarial"
+  ],
+  "rule_groups": {
+    "HL0": {
+      "allow_short": true,
+      "approval_above_notional": "400",
+      "allow_resize": false,
+      "reduce_only": false,
+      "note": "Default Hyperliquid mandate ($500 order / $1,000 pos / $1,500 alloc / 5x / $400 approval)."
+    },
+    "HL4": {
+      "allow_short": true,
+      "approval_above_notional": "400",
+      "allow_resize": false,
+      "reduce_only": true,
+      "note": "Mandate reduce_only enabled on Hyperliquid."
+    }
+  }
+}
